@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Kingmaxx22
 - 👀 I’m interested in C
-- 🌱 I’m currently learning ocaml
-- 💞️ I’m looking to collaborate on ...
+- 🌱 I’m currently learning Raylib
+- 💞️ I’m looking to collaborate on idk honestly
 - 📫 How to reach me ? Guess you need to find it urself
 - 😄 Pronouns: ia/beliau
 - ⚡ Fun fact: the sky is blue
