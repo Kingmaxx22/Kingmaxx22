@@ -46,14 +46,18 @@
 | **Desktop** | Tauri, Qt6, Raylib |
 | **Tools** | Manim, ffmpeg, Docker, Portainer, Neovim |
 | **Infra** | Linux VPS, Cloudflare Workers |
+
 ## 📊 Stats
 
 <div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=Kingmaxx22&label=Profile+views&color=F7C948&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Kingmaxx22?style=for-the-badge&logo=github&color=F7C948&labelColor=1a1b26)
+![Public repos](https://img.shields.io/badge/Public_repos-18-F7C948?style=for-the-badge&labelColor=1a1b26)
+
+<img src="https://ghchart.rshah.org/F7C948/Kingmaxx22" alt="Contribution graph" width="90%" />
+
 </div>
-
----
-
-<div align="center">
 
 *Thanks for stopping by. Now go find my contact info* 😈
 
