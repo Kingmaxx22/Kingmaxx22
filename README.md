@@ -55,7 +55,7 @@
 ![Followers](https://img.shields.io/github/followers/Kingmaxx22?style=for-the-badge&logo=github&color=F7C948&labelColor=1a1b26)
 ![Public repos](https://img.shields.io/badge/Public_repos-18-F7C948?style=for-the-badge&labelColor=1a1b26)
 
-<img src="https://ghchart.rshah.org/F7C948/Kingmaxx22" alt="Contribution graph" width="90%" />
+<img src="https://ghchart.rshah.org/2ea043/Kingmaxx22" alt="Contribution graph" width="90%" />
 
 ---
 
