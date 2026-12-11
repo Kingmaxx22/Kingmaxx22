@@ -30,19 +30,23 @@
 
 | Project | What it is |
 |---|---|
-| [**hsr-0cycle**](https://github.com/Kingmaxx22/hsr-0cycle) | Honkai: Star Rail 0-cycle team calculator. Python rules engine with a C++/Raylib UI |
-| **Job hunting agent** | Daily remote-job digest delivered by a Discord bot, running entirely on Cloudflare Workers |
-| **RTMP multistream relay** | Self-hosted relay on my VPS that pushes one stream to multiple platforms with ffmpeg |
+| [**hsr-0cycle**](https://github.com/Kingmaxx22/hsr-0cycle) | Honkai: Star Rail 0-cycle calculator in C++ |
+| [**manimations**](https://github.com/Kingmaxx22/manimations) | Automated 2D educational motion-graphics system on Manim CE |
+| [**jobhunt**](https://github.com/Kingmaxx22/jobhunt) | Remote job hunting agent in TypeScript |
+| [**kanjilearn**](https://github.com/Kingmaxx22/kanjilearn) | Offline-first kanji study PWA with stroke order and drills, also ships as a Tauri app |
+| [**iptvffmpeg**](https://github.com/Kingmaxx22/iptvffmpeg) | Tauri + ffmpeg live TV player for 11k IPTV channels |
+| [**wavetauri-radio**](https://github.com/Kingmaxx22/wavetauri-radio) | Tauri desktop client for 60k+ online radio stations |
+| [**qt-public-apis-explorer**](https://github.com/Kingmaxx22/qt-public-apis-explorer) | Native Qt6 browser for the public-apis registry |
+| [**Pico-obc**](https://github.com/Kingmaxx22/Pico-obc) | Onboard computer board firmware in C |
 
 ## 🧰 Tech stack
 
 | | |
 |---|---|
-| **Languages** | C, C++, Python |
-| **Graphics** | Raylib |
-| **Infra** | Linux VPS, Docker, Portainer, ffmpeg |
-| **Cloud** | Cloudflare Workers |
-
+| **Languages** | C, C++, Python, Rust, TypeScript, Kotlin, Go, GDScript |
+| **Desktop** | Tauri, Qt6, Raylib |
+| **Tools** | Manim, ffmpeg, Docker, Portainer, Neovim |
+| **Infra** | Linux VPS, Cloudflare Workers |
 ## 📊 Stats
 
 <div align="center">
