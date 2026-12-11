@@ -57,9 +57,8 @@
 
 <img src="https://ghchart.rshah.org/F7C948/Kingmaxx22" alt="Contribution graph" width="90%" />
 
+---
 
-</div>
-
-*Thanks for stopping by. Now go find my contact info* 😈
+<i>Thanks for stopping by. Now go find my contact info</i> 😈
 
 </div>
