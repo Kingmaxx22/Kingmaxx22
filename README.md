@@ -4,7 +4,7 @@
 
 **C / C++ tinkerer · self-hoster · builds things that probably shouldn't work but do**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=F7C948&center=true&vCenter=true&width=480&lines=Learning+Raylib+one+segfault+at+a+time;Running+my+own+VPS+%F0%9F%96%A5%EF%B8%8F;Zero+cycles.+Maximum+damage.;The+sky+is+blue." alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=F7C948&center=true&vCenter=true&width=480&lines=Learning+Raylib+one+segfault+at+a+time;Running+my+own+VPS+%F0%9F%96%A5%EF%B8%8F;The+sky+is+blue." alt="typing intro" />
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
