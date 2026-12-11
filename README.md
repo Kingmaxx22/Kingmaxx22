@@ -30,7 +30,6 @@
 
 | Project | What it is |
 |---|---|
-| [**hsr-0cycle**](https://github.com/Kingmaxx22/hsr-0cycle) | Honkai: Star Rail 0-cycle calculator in C++ |
 | [**manimations**](https://github.com/Kingmaxx22/manimations) | Automated 2D educational motion-graphics system on Manim CE |
 | [**jobhunt**](https://github.com/Kingmaxx22/jobhunt) | Remote job hunting agent in TypeScript |
 | [**kanjilearn**](https://github.com/Kingmaxx22/kanjilearn) | Offline-first kanji study PWA with stroke order and drills, also ships as a Tauri app |
