@@ -25,7 +25,7 @@
 - 🔭 Deep into **C** and currently learning **Raylib**
 - 🖥️ I run my own **VPS** and manage everything through **Portainer**
 - 🎮 I build tools for games I'm too invested in
-- 🤝 Looking to collaborate on... idk, honestly. Surprise me
+- 🤝 Looking to collaborate on... idk, honestly.
 - 📫 How to reach me? Guess you need to find it yourself
 - 😄 Pronouns: ia/beliau
 - ⚡ Fun fact: the sky is blue
